@@ -1,5 +1,11 @@
 # Changelog
 
+## [Unreleased]
+
+### Test execution
+
+- Hidden-key, fresh-context runs of T1–T10 on Claude Opus 5.5 and Claude Sonnet 5.5: both 10/10, no critical failures, affirmative L2/L3 verdicts on T9/T10. Runner-blind only: same model family as the grader, single grader. Raw answers and review in `tests/runs/2026-12-01-*`. Qwen/Codex/ChatGPT runs remain outstanding.
+
 ## [0.1.7] - 2026-10-29
 
 ### Execution update (same version)
